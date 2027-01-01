@@ -3,7 +3,7 @@
   "owner": "N6REJ",
   "repo": "joomla-packager",
   "visibility": "public",
-  "generatedAt": "2026-12-31T14:00:19.762Z",
+  "generatedAt": "2027-01-01T14:40:05.502Z",
   "stats": {
     "total": 8,
     "day": 0,
@@ -13,13 +13,13 @@
   "partial": {
     "day": false,
     "week": false,
-    "month": true
+    "month": false
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 81,
+    "count": 82,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-31",
+    "lastDate": "2027-01-01",
     "series": {
       "2026-10-10": 2,
       "2026-10-11": 2,
@@ -101,7 +101,8 @@
       "2026-12-28": 8,
       "2026-12-29": 8,
       "2026-12-30": 8,
-      "2026-12-31": 8
+      "2026-12-31": 8,
+      "2027-01-01": 8
     }
   },
   "profile": {
